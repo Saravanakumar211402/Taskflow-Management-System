@@ -1,0 +1,6 @@
+# Hide from GitHub language stats
+frontend/node_modules/* linguist-vendored
+frontend/src/*.js linguist-detectable=false
+frontend/src/*.jsx linguist-detectable=false
+*.js linguist-detectable=false
+*.jsx linguist-detectable=false
